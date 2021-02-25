@@ -8,10 +8,10 @@ Currently we have stood up four communication challenges integrated in meta thro
 [https://chat.coalition.development.exchange](https://chat.coalition.development.exchange)
 
 ## Wiki
-[http://wiki.coalition.development.exchange](http://wiki.coalition.development.exchange)
+[https://wiki.coalition.development.exchange](http://wiki.coalition.development.exchange)
 
 ## Microsoft Teams Standing Meeting
-[http://meeting.teams.coalition.development.exchange](http://meeting.teams.coalition.development.exchange)
+[https://meeting.teams.coalition.development.exchange](http://meeting.teams.coalition.development.exchange)
 
 ## Miro Board
-[http://miro.coalition.development.exchange](http://miro.coalition.development.exchange)
+[https://miro.coalition.development.exchange](http://miro.coalition.development.exchange)
